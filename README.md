@@ -1,5 +1,17 @@
-# Experiment backend emulator for musical.ly(6.8.0)
-it lacks many features, it only has login handler.
-There is nothing much to do since i don't have idea how to handle video upload myself
-note: after some days of reverse engieering the musical.ly build 6.8.0 i came to conclusion that the musicals were hosted on aws??? but can't confirm because i didin't find any direct url/domain in decompiled files, and still can't figure out the fyp and notifs protcol
-![image](https://github.com/user-attachments/assets/b4d74364-7d87-4522-915d-ec37c320b29f)
+# Experiment backend emulator for musical.ly iOS 6.1.3
+
+This project emulates a small part of the musical.ly backend and is now configured for **iOS 6.1.3** clients.
+
+## Current implemented endpoint
+- `POST /rest/passport/v2/login`
+
+## Notes
+- The backend currently focuses on login only.
+- Login can be disabled in `config.json`.
+- The login handler now validates client platform/version and returns `426` for unsupported clients.
+
+## Run
+```bash
+npm install
+npm start
+```

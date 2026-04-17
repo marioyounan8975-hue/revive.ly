@@ -1,3 +1,5 @@
 {
-    "IsLoginDisabled":false
+  "IsLoginDisabled": false,
+  "SupportedPlatform": "ios",
+  "SupportedVersion": "6.1.3"
 }
