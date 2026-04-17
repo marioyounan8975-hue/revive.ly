@@ -37,6 +37,7 @@ const demoFeed = [
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
+app.use(express.static('public'));
 
 app.use((req, res, next) => {
   res.header('Access-Control-Allow-Origin', '*');
@@ -52,6 +53,10 @@ app.use((req, res, next) => {
     req.headers['x-mus-client-version'] === '6.1.3';
 
   return next();
+});
+
+app.get('/', (_req, res) => {
+  res.sendFile(`${__dirname}/public/index.html`);
 });
 
 app.get('/health', (_req, res) => {

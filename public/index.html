@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>revive.ly iOS 6.1.3 demo</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="phone-shell">
+      <header class="topbar">
+        <span>9:41 AM</span>
+        <strong>musical.ly</strong>
+        <span>100%</span>
+      </header>
+
+      <section class="card">
+        <h1>revive.ly demo</h1>
+        <p>iOS 6.1.3-stijl API demo.</p>
+
+        <div class="row">
+          <input id="username" type="text" value="zrd" placeholder="Gebruikersnaam" />
+          <button id="loginBtn">Login</button>
+        </div>
+
+        <div id="loginResult" class="result">Nog niet ingelogd.</div>
+      </section>
+
+      <section class="card">
+        <div class="row">
+          <button id="loadFeedBtn">Laad feed</button>
+        </div>
+        <ul id="feed" class="feed"></ul>
+      </section>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

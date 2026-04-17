@@ -34,3 +34,15 @@ De feed response zet `feedStyle` op `ios-6.1.3` als één van deze checks waar i
 
 - User-Agent bevat `iPhone OS 6`
 - Header `x-mus-client-version` is `6.1.3`
+
+
+## Web demo (ik wil het zien)
+
+Open na `npm start` in je browser:
+
+- `http://localhost:8080`
+
+Daar kun je direct:
+
+- Inloggen met een gebruikersnaam
+- De feed laden in iOS 6.1.3-stijl
