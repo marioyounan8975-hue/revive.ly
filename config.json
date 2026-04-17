@@ -1,3 +1,5 @@
 {
-    "IsLoginDisabled":false
+  "ServerName": "revive.ly",
+  "IOSCompatibilityTarget": "6.1.3",
+  "IsLoginDisabled": false
 }

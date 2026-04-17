@@ -1,5 +1,36 @@
-# Experiment backend emulator for musical.ly(6.8.0)
-it lacks many features, it only has login handler.
-There is nothing much to do since i don't have idea how to handle video upload myself
-note: after some days of reverse engieering the musical.ly build 6.8.0 i came to conclusion that the musicals were hosted on aws??? but can't confirm because i didin't find any direct url/domain in decompiled files, and still can't figure out the fyp and notifs protcol
-![image](https://github.com/user-attachments/assets/b4d74364-7d87-4522-915d-ec37c320b29f)
+# revive.ly (musical.ly emulator)
+
+Deze repo bevat een **backend emulator** voor een oude musical.ly-achtige ervaring.
+
+## Belangrijke noot
+Een "exacte" 1-op-1 kopie van de originele musical.ly app is in praktijk niet haalbaar (gesloten broncode, private infrastructuur, juridische beperkingen).
+Wat deze projectversie wél doet:
+
+- Login endpoint emuleren.
+- Basis feed endpoint emuleren.
+- Profiel endpoint emuleren.
+- iOS 6.1.3 client-detectie ondersteunen via headers/user-agent.
+
+## Endpoints
+
+- `GET /health`
+- `POST /rest/passport/v2/login`
+- `GET /rest/musical/v1/feed`
+- `GET /rest/user/v1/profile/:userId`
+- `POST /rest/musical/v1/upload` (placeholder: geeft `501`)
+
+## Run
+
+```bash
+npm install
+npm start
+```
+
+Server draait standaard op `http://localhost:8080`.
+
+## iOS 6.1.3 mode trigger
+
+De feed response zet `feedStyle` op `ios-6.1.3` als één van deze checks waar is:
+
+- User-Agent bevat `iPhone OS 6`
+- Header `x-mus-client-version` is `6.1.3`
